@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Income & Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+
+/* Color Rules */
+.green{
+    background:#b7ffb7;
+}
+
+.yellow{
+    background:#fff5a8;
+}
+
+.red{
+    background:#ffb3b3;
+}
+
+.filter-box{
+    margin-top:20px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Income & Expense Tracker</h1>
+
+<div class="form-group">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<input type="text" id="reason" placeholder="Reason">
+
+<select id="bank">
+    <option value="">Select Bank</option>
+    <option>CBE</option>
+    <option>Awash</option>
+    <option>Dashen</option>
+    <option>Telebirr</option>
+</select>
+
+<select id="category">
+    <option value="">Category</option>
+    <option>Income</option>
+    <option>Expense</option>
+</select>
+
+<input type="date" id="date">
+
+<button onclick="addData()">Add</button>
+
+</div>
+
+<div class="filter-box">
+<input type="text" id="search" placeholder="Search history..." onkeyup="filterTable()">
+</div>
+
+<table id="dataTable">
+
+<thead>
+<tr>
+<th>Amount</th>
+<th>Reason</th>
+<th>Bank</th>
+<th>Category</th>
+<th>Date</th>
+</tr>
+</thead>
+
+<tbody id="tableBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js">
+
+</script>
+
+</body>
+</html>
